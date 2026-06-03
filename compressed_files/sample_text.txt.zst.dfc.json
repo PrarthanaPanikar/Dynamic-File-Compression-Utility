@@ -1,0 +1,12 @@
+{
+  "source": "C:\\Users\\My Dell\\OneDrive\\Desktop\\EDCIIT\\DSA\\Dynamic File Compression Utility\\input_files\\sample_text.txt",
+  "output": "C:\\Users\\My Dell\\OneDrive\\Desktop\\EDCIIT\\DSA\\Dynamic File Compression Utility\\compressed_files\\sample_text.txt.zst",
+  "codec": "zstd",
+  "level": 7,
+  "chunk_size": 4194304,
+  "dict_id": null,
+  "sha256": "b04cf0719498ba6c9e12eb6a3dbb7f8b60160185f8c455d922ababefb8b9092a",
+  "orig_bytes": 2414,
+  "out_bytes": 490,
+  "time_seconds": 0.0167
+}
